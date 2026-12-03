@@ -1,0 +1,5 @@
+services:
+  workspace:
+    build: .
+    ports:
+      - "127.0.0.1:${FOCUS_STACK_PORT:-8053}:80"
